@@ -1,0 +1,6 @@
+bin/
+obj/
+uploads/
+*.db
+appsettings.Production.json
+.env
