@@ -1,0 +1,14 @@
+[Unit]
+Description=Fincedo API
+After=network.target
+
+[Service]
+WorkingDirectory=/var/www/fincedo/api
+ExecStart=/usr/bin/dotnet /var/www/fincedo/api/Fincedo.Api.dll
+EnvironmentFile=/etc/fincedo.env
+User=www-data
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
